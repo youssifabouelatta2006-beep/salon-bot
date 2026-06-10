@@ -2,7 +2,7 @@ import os
 import sys
 from contextlib import asynccontextmanager
 from fastapi import FastAPI, Request, Form, HTTPException
-from fastapi.responses import HTMLResponse
+from fastapi.responses import HTMLResponse, RedirectResponse
 import uvicorn
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
@@ -27,7 +27,7 @@ app = FastAPI(title="SalonBot - WhatsApp Automation", lifespan=lifespan)
 
 @app.get("/")
 async def root():
-    return {"status": "ok", "bot": "SalonBot", "version": "1.0.0"}
+    return RedirectResponse(url="/dashboard")
 
 
 @app.get("/health")
