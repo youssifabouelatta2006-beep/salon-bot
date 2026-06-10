@@ -1,0 +1,24 @@
+{
+  "salon_name": "Salon Glowy ✨",
+  "slogan": "جمالك عنواننا",
+  "address": "شارع التحلية، الرياض، المملكة العربية السعودية",
+  "phone": "+966500000000",
+  "work_hours": {
+    "saturday": "10:00 - 21:00",
+    "sunday": "10:00 - 21:00",
+    "monday": "10:00 - 21:00",
+    "tuesday": "10:00 - 21:00",
+    "wednesday": "10:00 - 21:00",
+    "thursday": "10:00 - 23:00",
+    "friday": "مغلق"
+  },
+  "booking_policy": {
+    "advance_notice_hours": 2,
+    "cancellation_hours": 4,
+    "late_fee": "50 ريال",
+    "deposit_required": false
+  },
+  "languages": ["العربية", "English"],
+  "payment_methods": ["نقداً", "بطاقة ائتمان", "أبل باي", "تحويل بنكي"],
+  "welcome_message": "أهلاً وسهلاً بك في صالون glowy 💫\nأقدر أساعدك في:\n• استفسار عن الخدمات والأسعار\n• حجز موعد جديد\n• إلغاء أو تعديل موعد\n• تقييم الخدمة\n\nوش تبغى تسأل؟"
+}

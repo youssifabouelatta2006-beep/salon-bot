@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: salon-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: TWILIO_ACCOUNT_SID
+        sync: false
+      - key: TWILIO_AUTH_TOKEN
+        sync: false
+      - key: TWILIO_WHATSAPP_NUMBER
+        value: +14155238886
+      - key: SALON_NAME
+        value: Salon Glowy
+      - key: SALON_ADDRESS
+        value: شارع التحلية، الرياض
+      - key: SALON_PHONE
+        value: +966500000000
+      - key: SALON_WORK_HOURS
+        value: 10:00-21:00
+      - key: SALON_WORK_DAYS
+        value: الإثنين-السبت

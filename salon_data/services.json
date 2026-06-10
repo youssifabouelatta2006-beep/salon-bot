@@ -1,0 +1,136 @@
+[
+  {
+    "id": 1,
+    "name": "هايلايت + بلوند",
+    "name_en": "Highlights + Blonde",
+    "price": 450,
+    "currency": "ريال",
+    "duration_minutes": 150,
+    "category": "صبغات",
+    "description": "هايلايت متكامل مع لون بلوند عصري، يشمل الغسيل والترطيب",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "قص وتسريح",
+    "name_en": "Haircut & Styling",
+    "price": 200,
+    "currency": "ريال",
+    "duration_minutes": 60,
+    "category": "قص وتصفيف",
+    "description": "قص حسب الطلب مع تسريحة كاملة بمجفف أو مكواة",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "مكياج سهرة",
+    "name_en": "Evening Makeup",
+    "price": 300,
+    "currency": "ريال",
+    "duration_minutes": 90,
+    "category": "مكياج",
+    "description": "مكياج كامل للسهرات والمناسبات مع مثبت مكياج احترافي",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "مكياج ناعم",
+    "name_en": "Soft Makeup",
+    "price": 200,
+    "currency": "ريال",
+    "duration_minutes": 60,
+    "category": "مكياج",
+    "description": "مكياج ناعم يومي يناسب الدوام والمقابلات",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "باديكير + مانيكير",
+    "name_en": "Pedicure & Manicure",
+    "price": 250,
+    "currency": "ريال",
+    "duration_minutes": 120,
+    "category": "عناية بالأظافر",
+    "description": "باديكير ومانيكير كامل مع تقشير وترطيب وطلاء جل",
+    "available": true
+  },
+  {
+    "id": 6,
+    "name": "باديكير فقط",
+    "name_en": "Pedicure Only",
+    "price": 150,
+    "currency": "ريال",
+    "duration_minutes": 60,
+    "category": "عناية بالأظافر",
+    "description": "باديكير كامل مع تقشير القدمين وترطيب واختيار لون",
+    "available": true
+  },
+  {
+    "id": 7,
+    "name": "عناية بالبشرة (فيشال)",
+    "name_en": "Facial Treatment",
+    "price": 350,
+    "currency": "ريال",
+    "duration_minutes": 90,
+    "category": "عناية بالبشرة",
+    "description": "فيشال متكامل لتنظيف البشرة وترطيبها مع ماسك مخصص حسب نوع البشرة",
+    "available": true
+  },
+  {
+    "id": 8,
+    "name": "ليزر إزالة الشعر (منطقة)",
+    "name_en": "Laser Hair Removal (Area)",
+    "price": 200,
+    "currency": "ريال",
+    "duration_minutes": 30,
+    "category": "ليزر",
+    "description": "جلسة ليزر لمنطقة واحدة باستخدام أحدث أجهزة الليزر",
+    "available": true
+  },
+  {
+    "id": 9,
+    "name": "بدلة عروس كاملة",
+    "name_en": "Bride Full Package",
+    "price": 2500,
+    "currency": "ريال",
+    "duration_minutes": 360,
+    "category": "عروس",
+    "description": "باقة العروس الكاملة: مكياج + تسريحة + باديكير ومانيكير + فيشال + حفاجية",
+    "available": true,
+    "requires_deposit": true,
+    "deposit_amount": 500
+  },
+  {
+    "id": 10,
+    "name": "استشوار ومكواة",
+    "name_en": "Blow-dry & Flat Iron",
+    "price": 120,
+    "currency": "ريال",
+    "duration_minutes": 45,
+    "category": "قص وتصفيف",
+    "description": "استشوار أو مكواة بشكل احترافي",
+    "available": true
+  },
+  {
+    "id": 11,
+    "name": "صبغة شعر كاملة",
+    "name_en": "Full Hair Color",
+    "price": 350,
+    "currency": "ريال",
+    "duration_minutes": 120,
+    "category": "صبغات",
+    "description": "صبغة شعر كاملة بلون واحد مع مواد احترافية",
+    "available": true
+  },
+  {
+    "id": 12,
+    "name": "بلوكات",
+    "name_en": "Balayage",
+    "price": 550,
+    "currency": "ريال",
+    "duration_minutes": 180,
+    "category": "صبغات",
+    "description": "تقنية البلوكات الإسبانية مع لون مخصص حسب الرغبة",
+    "available": true
+  }
+]
